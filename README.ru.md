@@ -1,18 +1,30 @@
+<img src="scripts/branding/src/tile-macos.svg" alt="" width="96">
+
 # ArmDesk
+
+[![Сборка выпуска](../../actions/workflows/flutter-nightly.yml/badge.svg)](../../actions/workflows/flutter-nightly.yml)
+[![Тесты](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![Последний выпуск](https://img.shields.io/github/v/release/armilenru/armdesk)](../../releases/latest)
+[![Лицензия: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENCE)
 
 [English version](README.md)
 
 ArmDesk это форк клиента удалённого рабочего стола
 [RustDesk](https://github.com/rustdesk/rustdesk). Его собирает ИТ-студия
-[ARMILEN](https://www.armilen.ru) для поддержки своих клиентов. Клиент заранее
-настроен на наши серверы и выходит под нашим именем. Сборка независимая:
-проект RustDesk с ней не связан и её не одобрял.
+[ARMILEN](https://www.armilen.ru) для поддержки своих клиентов. Человек
+запускает программу, и наш специалист подключается к его экрану, а адрес
+сервера и ключ вводить не нужно: клиент заранее настроен на наши серверы и
+выходит под нашим именем. Сборка независимая: проект RustDesk с ней не связан
+и её не одобрял.
 
-## Где скачать
+## Быстрый старт
 
-Установщики для Windows, macOS, Linux и Android лежат на
-https://www.armilen.ru/support. Те же файлы приложены к
-[релизам](../../releases) этого репозитория.
+1. Скачайте ArmDesk для Windows, macOS, Linux или Android на
+   https://www.armilen.ru/support. Те же файлы приложены к
+   [релизам](../../releases) этого репозитория.
+2. Запустите его. На Windows и Linux программа работает без установки и прав
+   администратора.
+3. Продиктуйте специалисту ARMILEN ID и одноразовый пароль из главного окна.
 
 ## Отличия от RustDesk
 
@@ -34,6 +46,24 @@ https://www.armilen.ru/support. Те же файлы приложены к
 Номер версии читается как `<версия RustDesk>-<сборка ArmDesk>`: `1.5.0-1` это
 первая сборка ArmDesk на основе RustDesk 1.5.0. Новые версии RustDesk
 вливаются по мере выхода.
+
+## Состояние
+
+ArmDesk ведёт ARMILEN, им пользуются наши клиенты. Исправления выходят только
+в последней версии. Вопросы: info@armilen.ru.
+
+## Сообщить о проблеме
+
+- Ошибка в ArmDesk: напишите на info@armilen.ru шаги, что ожидали и что
+  получили.
+- Ошибка, которая есть и в RustDesk: сообщите о ней
+  [RustDesk](https://github.com/rustdesk/rustdesk/issues), и исправление
+  дойдёт до обоих.
+- Уязвимость: сообщите закрыто, как описано в
+  [политике безопасности](.github/SECURITY.md).
+
+Пул-реквесты принимаем. Исправление ошибки идёт с тестом, который без него
+падает.
 
 ## Сборка
 

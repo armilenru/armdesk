@@ -62,7 +62,8 @@ release gets fixes. Questions: info@armilen.ru.
 - A vulnerability: report it privately, as the
   [security policy](.github/SECURITY.md) describes.
 
-Pull requests are welcome. A bug fix comes with a test that fails without it.
+Pull requests are welcome: the [contributing guide](.github/CONTRIBUTING.md)
+says where a change goes and what it needs.
 
 ## Building
 

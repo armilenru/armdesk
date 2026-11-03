@@ -6,7 +6,7 @@
 //
 // Run: node scripts/check-readme.mjs
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 const readmes = { "README.md": read("README.md"), "README.ru.md": read("README.ru.md") };
@@ -45,6 +45,20 @@ for (const [name, text] of Object.entries(readmes)) {
 	for (const [, repo] of text.matchAll(/github\.com\/([\w.-]+\/[\w.-]+)/g)) {
 		if (repo === "rustdesk/rustdesk") continue;
 		problems.push(`${name} links to github.com/${repo}; link to this repository relatively, e.g. ../../releases`);
+	}
+}
+
+// A badge or a file link that points nowhere keeps rendering, as "no status" or
+// a broken image, and nothing fails: upstream merges can rename or delete the
+// workflow behind a badge.
+for (const [name, text] of Object.entries(readmes)) {
+	const targets = new Set([...text.matchAll(/\]\(([^)\s#]+)[^)]*\)|src="([^"]+)"/g)].map((m) => m[1] ?? m[2]));
+	for (const target of targets) {
+		const workflow = target.match(/^\.\.\/\.\.\/actions\/workflows\/([^/]+)\/badge\.svg$/)?.[1];
+		const file = workflow ? `.github/workflows/${workflow}` : /^(\.\.\/|[a-z]+:)/.test(target) ? null : target;
+		if (file && !existsSync(new URL(`../${file}`, import.meta.url))) {
+			problems.push(`${name} points at ${target}, but ${file} does not exist`);
+		}
 	}
 }
 

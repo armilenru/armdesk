@@ -1,0 +1,506 @@
+# osv-scanner exceptions (ws secscan). Each carries its reason and a review
+# date; on that date the scan reports them again. A new advisory is reported at
+# once: exceptions name advisories, not packages.
+
+# The crates the client talks to other machines through. They are to be updated
+# ahead of RustDesk, together with the script that merges its releases
+[[IgnoredVulns]]
+id = "GHSA-2mjx-qc3c-rqvc"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-4fcv-w3qc-ppgg"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-82j2-j2ch-gfr8"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-8c75-8mhr-p7r9"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-965h-392x-2mh5"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-c8m5-c952-6cm4"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-ghm9-cr32-g9qj"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-h2v8-394m-p7vv"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-hppc-g8h3-xhp3"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-phqj-4mhp-q6mq"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-pqf5-4pqq-29f5"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-pwjx-qhcg-rvj4"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-rpmj-rpgj-qmpm"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-w44r-93j7-qv28"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-xgp8-3hg3-c2mh"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-xmgf-hq76-4vx2"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-xp3w-r5p5-63rr"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "GHSA-xv59-967r-8726"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0004"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0022"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0049"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0098"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0099"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0104"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0285"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0338"
+ignoreUntil = 2027-01-25
+reason = "quinn-proto: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0339"
+ignoreUntil = 2027-01-25
+reason = "quinn-proto: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0340"
+ignoreUntil = 2027-01-25
+reason = "quinn-proto: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0341"
+ignoreUntil = 2027-01-25
+reason = "quinn-proto: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0342"
+ignoreUntil = 2027-01-25
+reason = "quinn-proto: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0346"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0348"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0349"
+ignoreUntil = 2027-01-25
+reason = "rustls: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0381"
+ignoreUntil = 2027-01-25
+reason = "webpki-roots: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0382"
+ignoreUntil = 2027-01-25
+reason = "rustls-webpki: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0383"
+ignoreUntil = 2027-01-25
+reason = "webpki-root-certs: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0463"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0473"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0474"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0475"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0476"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0477"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0478"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0479"
+ignoreUntil = 2027-01-25
+reason = "openssl: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0523"
+ignoreUntil = 2027-01-25
+reason = "quinn-proto: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0524"
+ignoreUntil = 2027-01-25
+reason = "quinn-proto: update ahead of upstream is planned"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0538"
+ignoreUntil = 2027-01-25
+reason = "quinn-udp: update ahead of upstream is planned"
+
+# RustDesk's lock: these crates move with its releases
+[[IgnoredVulns]]
+id = "GHSA-22q8-ghmq-63vf"
+ignoreUntil = 2027-01-25
+reason = "libgit2-sys: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-2p6r-x3vv-xqm2"
+ignoreUntil = 2027-01-25
+reason = "rpassword: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-cq8v-f236-94qc"
+ignoreUntil = 2027-01-25
+reason = "rand: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-g98v-hv3f-hcfr"
+ignoreUntil = 2027-01-25
+reason = "atty: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-h97m-ww89-6jmq"
+ignoreUntil = 2027-01-25
+reason = "idna: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-j39j-6gw9-jw6h"
+ignoreUntil = 2027-01-25
+reason = "git2: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-jcr6-4frq-9gjj"
+ignoreUntil = 2027-01-25
+reason = "users: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-m65q-v92h-cm7q"
+ignoreUntil = 2027-01-25
+reason = "users: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-pg9f-39pc-qf8g"
+ignoreUntil = 2027-01-25
+reason = "crossbeam-channel: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-r6v5-fh4h-64xc"
+ignoreUntil = 2027-01-25
+reason = "time: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-wcg3-cvx6-7396"
+ignoreUntil = 2027-01-25
+reason = "time: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "GHSA-wrw7-89jp-8q8g"
+ignoreUntil = 2027-01-25
+reason = "glib: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2020-0071"
+ignoreUntil = 2027-01-25
+reason = "time: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2021-0145"
+ignoreUntil = 2027-01-25
+reason = "atty: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2023-0059"
+ignoreUntil = 2027-01-25
+reason = "users: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0013"
+ignoreUntil = 2027-01-25
+reason = "libgit2-sys: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0421"
+ignoreUntil = 2027-01-25
+reason = "idna: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0429"
+ignoreUntil = 2027-01-25
+reason = "glib: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0024"
+ignoreUntil = 2027-01-25
+reason = "crossbeam-channel: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0040"
+ignoreUntil = 2027-01-25
+reason = "users: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0008"
+ignoreUntil = 2027-01-25
+reason = "git2: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0009"
+ignoreUntil = 2027-01-25
+reason = "time: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0097"
+ignoreUntil = 2027-01-25
+reason = "rand: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0183"
+ignoreUntil = 2027-01-25
+reason = "git2: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0184"
+ignoreUntil = 2027-01-25
+reason = "git2: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0186"
+ignoreUntil = 2027-01-25
+reason = "memmap2: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0190"
+ignoreUntil = 2027-01-25
+reason = "anyhow: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0194"
+ignoreUntil = 2027-01-25
+reason = "quick-xml: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0195"
+ignoreUntil = 2027-01-25
+reason = "quick-xml: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0221"
+ignoreUntil = 2027-01-25
+reason = "event-listener: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0293"
+ignoreUntil = 2027-01-25
+reason = "ringbuf: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0386"
+ignoreUntil = 2027-01-25
+reason = "tokio: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0387"
+ignoreUntil = 2027-01-25
+reason = "crypto-bigint: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0395"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0397"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0399"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0400"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0401"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0402"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0403"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0404"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0406"
+ignoreUntil = 2027-01-25
+reason = "zstd-safe: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0410"
+ignoreUntil = 2027-01-25
+reason = "zstd-sys: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0418"
+ignoreUntil = 2027-01-25
+reason = "libz-sys: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0486"
+ignoreUntil = 2027-01-25
+reason = "rustix: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0592"
+ignoreUntil = 2027-01-25
+reason = "url: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0620"
+ignoreUntil = 2027-01-25
+reason = "curve25519-dalek: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0650"
+ignoreUntil = 2027-01-25
+reason = "serde_json: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0659"
+ignoreUntil = 2027-01-25
+reason = "serde_json: upstream's version, updated with its next release"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0706"
+ignoreUntil = 2027-01-25
+reason = "git2: upstream's version, updated with its next release"
+
+# "Unmaintained" notices without a known vulnerability
+[[IgnoredVulns]]
+id = "RUSTSEC-2017-0008"
+ignoreUntil = 2027-03-22
+reason = "serial: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2021-0137"
+ignoreUntil = 2027-03-22
+reason = "sodiumoxide: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2021-0139"
+ignoreUntil = 2027-03-22
+reason = "ansi_term: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2022-0056"
+ignoreUntil = 2027-03-22
+reason = "clipboard: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2023-0040"
+ignoreUntil = 2027-03-22
+reason = "users: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2023-0051"
+ignoreUntil = 2027-03-22
+reason = "dlopen_derive: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0370"
+ignoreUntil = 2027-03-22
+reason = "proc-macro-error: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0375"
+ignoreUntil = 2027-03-22
+reason = "atty: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0384"
+ignoreUntil = 2027-03-22
+reason = "instant: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0388"
+ignoreUntil = 2027-03-22
+reason = "derivative: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0436"
+ignoreUntil = 2027-03-22
+reason = "paste: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0056"
+ignoreUntil = 2027-03-22
+reason = "adler: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0075"
+ignoreUntil = 2027-03-22
+reason = "unic-char-range: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0080"
+ignoreUntil = 2027-03-22
+reason = "unic-common: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0081"
+ignoreUntil = 2027-03-22
+reason = "unic-char-property: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0083"
+ignoreUntil = 2027-03-22
+reason = "unic-ucd-bidi: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0096"
+ignoreUntil = 2027-03-22
+reason = "unic-bidi: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0098"
+ignoreUntil = 2027-03-22
+reason = "unic-ucd-version: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0124"
+ignoreUntil = 2027-03-22
+reason = "rand_os: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0141"
+ignoreUntil = 2027-03-22
+reason = "bincode: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0192"
+ignoreUntil = 2027-03-22
+reason = "ttf-parser: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0370"
+ignoreUntil = 2027-03-22
+reason = "zvariant: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0371"
+ignoreUntil = 2027-03-22
+reason = "zbus_names: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0372"
+ignoreUntil = 2027-03-22
+reason = "zvariant_derive: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0441"
+ignoreUntil = 2027-03-22
+reason = "pin-utils: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0542"
+ignoreUntil = 2027-03-22
+reason = "humantime: unmaintained, comes with upstream's code"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+ignoreUntil = 2027-03-22
+reason = "chrono: unmaintained, comes with upstream's code"

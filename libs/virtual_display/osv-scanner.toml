@@ -1,0 +1,149 @@
+# osv-scanner exceptions (ws secscan). Each carries its reason and a review
+# date; on that date the scan reports them again. A new advisory is reported at
+# once: exceptions name advisories, not packages.
+
+# Cargo reads only the lock at the root of the workspace; this one is a leftover
+[[IgnoredVulns]]
+id = "GHSA-2gh3-rmm4-6rq5"
+ignoreUntil = 2027-03-22
+reason = "protobuf: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-434x-w66g-qw3r"
+ignoreUntil = 2027-03-22
+reason = "bytes: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-4q83-7cq4-p6wg"
+ignoreUntil = 2027-03-22
+reason = "tokio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-7rrj-xr53-82p7"
+ignoreUntil = 2027-03-22
+reason = "tokio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-cq8v-f236-94qc"
+ignoreUntil = 2027-03-22
+reason = "rand: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-g98v-hv3f-hcfr"
+ignoreUntil = 2027-03-22
+reason = "atty: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-mc8h-8q98-g5hr"
+ignoreUntil = 2027-03-22
+reason = "remove_dir_all: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-r8w9-5wcg-vfj7"
+ignoreUntil = 2027-03-22
+reason = "mio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-rr8g-9fpq-6wmg"
+ignoreUntil = 2027-03-22
+reason = "tokio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "GHSA-wcg3-cvx6-7396"
+ignoreUntil = 2027-03-22
+reason = "time: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2020-0071"
+ignoreUntil = 2027-03-22
+reason = "time: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2021-0137"
+ignoreUntil = 2027-03-22
+reason = "sodiumoxide: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2021-0145"
+ignoreUntil = 2027-03-22
+reason = "atty: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2023-0001"
+ignoreUntil = 2027-03-22
+reason = "tokio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2023-0005"
+ignoreUntil = 2027-03-22
+reason = "tokio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2023-0018"
+ignoreUntil = 2027-03-22
+reason = "remove_dir_all: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0019"
+ignoreUntil = 2027-03-22
+reason = "mio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0375"
+ignoreUntil = 2027-03-22
+reason = "atty: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0384"
+ignoreUntil = 2027-03-22
+reason = "instant: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0437"
+ignoreUntil = 2027-03-22
+reason = "protobuf: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2025-0023"
+ignoreUntil = 2027-03-22
+reason = "tokio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0007"
+ignoreUntil = 2027-03-22
+reason = "bytes: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0097"
+ignoreUntil = 2027-03-22
+reason = "rand: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0190"
+ignoreUntil = 2027-03-22
+reason = "anyhow: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0202"
+ignoreUntil = 2027-03-22
+reason = "cxx: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0386"
+ignoreUntil = 2027-03-22
+reason = "tokio: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0395"
+ignoreUntil = 2027-03-22
+reason = "zstd-safe: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0397"
+ignoreUntil = 2027-03-22
+reason = "zstd-safe: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0399"
+ignoreUntil = 2027-03-22
+reason = "zstd-safe: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0400"
+ignoreUntil = 2027-03-22
+reason = "zstd-safe: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0401"
+ignoreUntil = 2027-03-22
+reason = "zstd-safe: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0403"
+ignoreUntil = 2027-03-22
+reason = "zstd-safe: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0406"
+ignoreUntil = 2027-03-22
+reason = "zstd-safe: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0441"
+ignoreUntil = 2027-03-22
+reason = "pin-utils: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0542"
+ignoreUntil = 2027-03-22
+reason = "humantime: this lock builds nothing"
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+ignoreUntil = 2027-03-22
+reason = "chrono: this lock builds nothing"
